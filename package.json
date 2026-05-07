@@ -1,0 +1,36 @@
+{
+  "name": "continue-openai-compatible-config-wizard",
+  "version": "0.1.0",
+  "description": "Offline config wizard for Continue/VS Code-style OpenAI-compatible base_url provider setups.",
+  "type": "module",
+  "bin": {
+    "continue-openai-compatible-config-wizard": "./src/cli.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js && node scripts/scan-secrets.js",
+    "scan:secrets": "node scripts/scan-secrets.js",
+    "demo": "node src/cli.js --base-url https://www.tken.shop/v1 --model demo-chat --title tken-chat --embedding-model demo-embedding"
+  },
+  "keywords": [
+    "continue",
+    "vscode",
+    "coding-assistant",
+    "openai-compatible",
+    "base-url",
+    "provider-config",
+    "ai-agents",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vivian254338489/continue-openai-compatible-config-wizard.git"
+  },
+  "homepage": "https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=continue-openai-compatible-config-wizard&utm_content=package_homepage",
+  "bugs": {
+    "url": "https://github.com/vivian254338489/continue-openai-compatible-config-wizard/issues"
+  }
+}

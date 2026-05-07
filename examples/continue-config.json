@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "title": "tken-chat",
+      "provider": "openai",
+      "model": "replace-with-chat-model",
+      "apiBase": "https://www.tken.shop/v1",
+      "apiKey": "${OPENAI_COMPAT_API_KEY}"
+    }
+  ],
+  "embeddingsProvider": {
+    "provider": "openai",
+    "model": "replace-with-embedding-model",
+    "apiBase": "https://www.tken.shop/v1",
+    "apiKey": "${OPENAI_COMPAT_API_KEY}"
+  }
+}
